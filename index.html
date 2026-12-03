@@ -26,7 +26,7 @@
 <style>
   /* ---- тема: шесть цветов, два шрифта --------------------------------- */
   .v-page {
-    --v-canvas: #16181c; --v-surface: #22252b;
+    --v-canvas: #0b0b0c; --v-surface: #141415;
     --v-ink: #f2f1ee; --v-ink-soft: #a5a9b0;
     --v-accent: #55c0cb; --v-accent-ink: #f5ffff;
     --v-font-display: "Rubik", "Arial", system-ui, sans-serif;
@@ -41,7 +41,7 @@
     --v-accent-25: color-mix(in oklab, var(--v-accent) 25%, transparent);
     --v-accent-10: color-mix(in oklab, var(--v-accent) 10%, transparent);
   }
-  html, body { background: #16181c; }
+  html, body { background: #0b0b0c; }
   .v-page .v-lede { font-weight: 400; }
   .v-page .v-label { font-weight: 500; }
   .v-page .v-btn { font-size: var(--v-t-base); font-weight: 600; }
@@ -324,12 +324,12 @@
 #demo-booking fieldset {border:1px solid #59616b;border-radius:8px;margin:.8rem 0;padding:.8rem;min-width:0}
 #demo-booking .s-chips {display:flex;flex-wrap:wrap;gap:.45rem}
 #demo-booking .s-chips--col {display:grid}
-#demo-booking label {display:flex;align-items:center;gap:.5rem;padding:.45rem .7rem;border-radius:6px;background:#282c33;cursor:pointer}
+#demo-booking label {display:flex;align-items:center;gap:.5rem;padding:.45rem .7rem;border-radius:6px;background:#19191a;cursor:pointer}
 #demo-booking label:has(input:checked) {outline:1px solid #f4bf57}
-#demo-booking .s-bubble {padding:1rem;border-radius:8px;background:#282c33}
+#demo-booking .s-bubble {padding:1rem;border-radius:8px;background:#19191a}
 @media(max-width:680px){.demo-photos {grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style><link rel="stylesheet" href="navigation.css">
-</head>
+<style>body:has(> .v-page){background:#0b0b0c}</style></head>
 <body>
 <div class="v-page">
   <span data-v-progress></span>
@@ -347,7 +347,7 @@
   <main>
 
     <!-- 1 · УЗНАВАНИЕ: машина под жёстким светом на весь экран -->
-    <section id="top" data-v-act="pin" data-v-span="2.0" data-v-drift="#16181c" aria-label="Автосервис и детейлинг по записи">
+    <section id="top" data-v-act="pin" data-v-span="2.0" data-v-drift="#0b0b0c" aria-label="Автосервис и детейлинг по записи">
       <div data-v-stage>
         <div class="v-layer hero__back" data-v-parallax="-0.7">
           <picture>
@@ -378,7 +378,7 @@
     </section>
 
     <!-- 2 · ЦЕНА БЕЗДЕЙСТВИЯ и ПОВОРОТ: «приезжайте, посмотрим» -->
-    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#1a1d22" id="poka" aria-label="Почему осмотр без цены дорого обходится">
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#0b0b0c" id="poka" aria-label="Почему осмотр без цены дорого обходится">
       <div class="v-wrap">
         <div class="poka__head" data-v-in data-v-stagger="70">
           <span class="v-label">Пока в другом сервисе: «приезжайте, посмотрим»</span>
@@ -403,7 +403,7 @@
     </section>
 
     <!-- 3 · ПОВОРОТ → ДОКАЗАТЕЛЬСТВО: «просвет», фирменный ход -->
-    <section id="prosvet" data-v-act="pin" data-v-span="2.4" data-v-drift="#131518" aria-label="Что показывает диагностика">
+    <section id="prosvet" data-v-act="pin" data-v-span="2.4" data-v-drift="#0b0b0c" aria-label="Что показывает диагностика">
       <div data-v-stage>
         <div class="xr">
           <div class="xr__head">
@@ -449,7 +449,7 @@
     </section>
 
     <!-- 4 · ДОКАЗАТЕЛЬСТВО: как проходит визит, лента шагов -->
-    <section id="kak" data-v-act="pan" data-v-span="2.5" data-v-drift="#1a1d22" aria-label="Как проходит визит">
+    <section id="kak" data-v-act="pan" data-v-span="2.5" data-v-drift="#0b0b0c" aria-label="Как проходит визит">
       <div data-v-stage>
         <div class="kak">
           <div class="rail" data-v-pan="0.04">
@@ -504,7 +504,7 @@
     
 
     <!-- 7 · ДЕЙСТВИЕ: запись на диагностику -->
-    <section class="v-section" id="gallery"><div class="v-wrap"><h2 class="v-display v-display--lg">Работы в боксе</h2><div class="demo-photos"><figure><img src="assets/diagnosis.webp" width="960" height="960" loading="lazy" decoding="async" alt="Компьютерная диагностика"><figcaption>Компьютерная диагностика</figcaption></figure><figure><img src="assets/oil.webp" width="960" height="960" loading="lazy" decoding="async" alt="Замена масла"><figcaption>Замена масла</figcaption></figure><figure><img src="assets/brakes.webp" width="960" height="960" loading="lazy" decoding="async" alt="Проверка тормозов"><figcaption>Проверка тормозов</figcaption></figure><figure><img src="assets/suspension.webp" width="960" height="960" loading="lazy" decoding="async" alt="Осмотр подвески"><figcaption>Осмотр подвески</figcaption></figure><figure><img src="assets/polish.webp" width="960" height="960" loading="lazy" decoding="async" alt="Полировка кузова"><figcaption>Полировка кузова</figcaption></figure><figure><img src="assets/wheels.webp" width="960" height="960" loading="lazy" decoding="async" alt="Балансировка колеса"><figcaption>Балансировка колеса</figcaption></figure><figure><img src="assets/scan.webp" width="960" height="960" loading="lazy" decoding="async" alt="Считывание ошибок"><figcaption>Считывание ошибок</figcaption></figure><figure><img src="assets/service.webp" width="960" height="960" loading="lazy" decoding="async" alt="Обслуживание двигателя"><figcaption>Обслуживание двигателя</figcaption></figure><figure><img src="assets/white-sedan.webp" width="960" height="960" loading="lazy" decoding="async" alt="Белый BMW с открытым капотом рядом с диагностическим оборудованием"><figcaption>Белый BMW в сервисном боксе</figcaption></figure></div></div></section><section data-v-act="flow" data-v-drift="#16181c" id="zapis" aria-label="Записаться на диагностику">
+    <section class="v-section" id="gallery"><div class="v-wrap"><h2 class="v-display v-display--lg">Работы в боксе</h2><div class="demo-photos"><figure><img src="assets/diagnosis.webp" width="960" height="960" loading="lazy" decoding="async" alt="Компьютерная диагностика"><figcaption>Компьютерная диагностика</figcaption></figure><figure><img src="assets/oil.webp" width="960" height="960" loading="lazy" decoding="async" alt="Замена масла"><figcaption>Замена масла</figcaption></figure><figure><img src="assets/brakes.webp" width="960" height="960" loading="lazy" decoding="async" alt="Проверка тормозов"><figcaption>Проверка тормозов</figcaption></figure><figure><img src="assets/suspension.webp" width="960" height="960" loading="lazy" decoding="async" alt="Осмотр подвески"><figcaption>Осмотр подвески</figcaption></figure><figure><img src="assets/polish.webp" width="960" height="960" loading="lazy" decoding="async" alt="Полировка кузова"><figcaption>Полировка кузова</figcaption></figure><figure><img src="assets/wheels.webp" width="960" height="960" loading="lazy" decoding="async" alt="Балансировка колеса"><figcaption>Балансировка колеса</figcaption></figure><figure><img src="assets/scan.webp" width="960" height="960" loading="lazy" decoding="async" alt="Считывание ошибок"><figcaption>Считывание ошибок</figcaption></figure><figure><img src="assets/service.webp" width="960" height="960" loading="lazy" decoding="async" alt="Обслуживание двигателя"><figcaption>Обслуживание двигателя</figcaption></figure><figure><img src="assets/white-sedan.webp" width="960" height="960" loading="lazy" decoding="async" alt="Белый BMW с открытым капотом рядом с диагностическим оборудованием"><figcaption>Белый BMW в сервисном боксе</figcaption></figure></div></div></section><section data-v-act="flow" data-v-drift="#0b0b0c" id="zapis" aria-label="Записаться на диагностику">
       <div class="close" data-v-spotlight>
         <div class="close__inner">
           <div data-v-in data-v-stagger="80">
